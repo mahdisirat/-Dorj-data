@@ -138,7 +138,7 @@
       .x-card h3 { margin: 0 0 10px; font: var(--type-label); color: var(--text-secondary); }
       .x-card h3 + .x-chips { margin-bottom: 4px; }
       .x-card .x-word-head { margin-bottom: 4px; }
-      .x-acts { display: flex; gap: 6px; flex: none; }
+      .x-acts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; flex: 0 1 auto; }
       .x-ltr { direction: ltr; text-align: left; }
       .x-roman { font-family: "Geist", var(--sans); color: var(--text-secondary); }
       .x-dk { margin-top: 14px; padding: 14px 16px; border-radius: var(--r-m); background: var(--fill-primary-on); }
@@ -460,25 +460,25 @@
               <a class="link x-wodlink" id="wodlink" href="#wod" hidden>واژهٔ امروز</a>
             </div>
             <div class="x-search">
-              <div class="x-modes" id="modes" role="tablist" aria-label="نوع جست‌وجو">
+              <div class="x-modes" id="modes" role="tablist" aria-label="نوع جست&zwnj;وجو">
                 <button type="button" role="tab" data-m="fa" aria-selected="true">فارسی</button>
                 <button type="button" role="tab" data-m="fe" aria-selected="false">فارسی به انگلیسی</button>
                 <button type="button" role="tab" data-m="ef" aria-selected="false">انگلیسی به فارسی</button>
                 <button type="button" role="tab" data-m="ee" aria-selected="false">انگلیسی به انگلیسی</button>
-                <button type="button" role="tab" data-m="rh" aria-selected="false">قافیه‌یاب</button>
-                <button type="button" role="tab" data-m="rev" aria-selected="false">جست‌وجوی معکوس</button>
-                <button type="button" role="tab" data-m="ana" aria-selected="false">آناگرام (جابه‌جایی حروف)</button>
+                <button type="button" role="tab" data-m="rh" aria-selected="false">قافیه&zwnj;یاب</button>
+                <button type="button" role="tab" data-m="rev" aria-selected="false">جست&zwnj;وجوی معکوس</button>
+                <button type="button" role="tab" data-m="ana" aria-selected="false">آناگرام (جابه&zwnj;جایی حروف)</button>
                 <button type="button" role="tab" data-m="nb" aria-selected="false">دفترچهٔ من</button>
               </div>
               <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="یه کلمه بنویس…"
-                role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" aria-label="جست‌وجوی واژه" />
+                role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" aria-label="جست&zwnj;وجوی واژه" />
               <ul class="x-sugg" id="sugg" role="listbox" aria-label="پیشنهادها" hidden></ul>
               <p class="x-msg" id="msg" role="status"></p>
             </div>
             <button class="btn" id="random" type="button">واژهٔ تصادفی</button>
           </header>
           <section class="x-card x-wod" id="wod" aria-labelledby="wod-w" hidden></section>
-          <div class="x-ex" id="examples"><span>نمونه‌ها:</span></div>
+          <div class="x-ex" id="examples"><span>نمونه&zwnj;ها:</span></div>
           <div class="x-stage">
             <aside class="x-panel" id="panel" aria-label="جزئیات واژه">
               <button class="x-grip" id="grip" type="button" aria-expanded="false" aria-label="باز و بسته کردن جزئیات"></button>
@@ -489,20 +489,20 @@
               <div id="detail"></div>
             </aside>
             <div class="x-map" id="map">
-              <svg id="svg" aria-label="نقشهٔ واژه‌ها" role="application">
+              <svg id="svg" aria-label="نقشهٔ واژه&zwnj;ها" role="application">
                 <g id="vp"><g id="links"></g><g id="nodes"></g></g>
               </svg>
               <button class="btn x-all" id="all" type="button" hidden></button>
               <div class="x-tools">
-                <button type="button" id="zin" aria-label="بزرگ‌نمایی">+</button>
-                <button type="button" id="zout" aria-label="کوچک‌نمایی">−</button>
+                <button type="button" id="zin" aria-label="بزرگ&zwnj;نمایی">+</button>
+                <button type="button" id="zout" aria-label="کوچک&zwnj;نمایی">−</button>
                 <button type="button" id="zfit" aria-label="نمایش همهٔ نقشه">⤢</button>
               </div>
-              <p class="x-legend"><span><i></i>معنا و مترادف‌ها</span><span><i class="ant"></i>متضاد</span><span>روی هر واژه بزن تا مرکز نقشه شود</span></p>
+              <p class="x-legend"><span><i></i>معنا و مترادف&zwnj;ها</span><span><i class="ant"></i>متضاد</span><span>روی هر واژه بزن تا مرکز نقشه شود</span></p>
               <div class="x-tip" id="tip" hidden></div>
             </div>
           </div>
-          <section class="x-res" id="res" aria-label="نتیجهٔ جست‌وجو" hidden>
+          <section class="x-res" id="res" aria-label="نتیجهٔ جست&zwnj;وجو" hidden>
             <div class="x-res__in">
               <div class="x-hist">
                 <button class="btn" id="back2" type="button" disabled>→ قبلی</button>
@@ -514,7 +514,7 @@
           <section class="x-res" id="nbv" aria-label="دفترچهٔ من" hidden>
             <div class="x-res__in" id="nbin"></div>
           </section>
-          <section class="x-res" id="rev" aria-label="جست‌وجوی معکوس" hidden>
+          <section class="x-res" id="rev" aria-label="جست&zwnj;وجوی معکوس" hidden>
             <div class="x-res__in" id="revin"></div>
           </section>
           <section class="x-res" id="ana" aria-label="آناگرام" hidden>
@@ -524,18 +524,18 @@
       </main>
       <footer class="foot">
         <div class="x-credits">
-          <p>ریشه‌شناسی: ویکی‌واژه (<span dir="ltr">CC BY-SA 4.0</span>، از طریق <span dir="ltr">kaikki.org</span>) و لغت‌نامهٔ دهخدا</p>
+          <p>ریشه&zwnj;شناسی: ویکی&zwnj;واژه (<span dir="ltr">CC BY-SA 4.0</span>، از طریق <span dir="ltr">kaikki.org</span>) و لغت&zwnj;نامهٔ دهخدا</p>
           <p>مترادف و متضاد: Dehkhoda-Lexicon (CC BY-SA 4.0) بر پایهٔ فرهنگ جامع واژگان مترادف و متضاد فارسی، خداپرستی</p>
-          <p>معانی دهخدا: مجموعه‌دادهٔ n9e6y/persian-dehkhoda-dictionary، مجوز CC BY-NC-SA 4.0 (فقط استفادهٔ غیرتجاری)</p>
+          <p>معانی دهخدا: مجموعه&zwnj;دادهٔ n9e6y/persian-dehkhoda-dictionary، مجوز CC BY-NC-SA 4.0 (فقط استفادهٔ غیرتجاری)</p>
           <p>فرهنگ فارسی معین (محمد معین)</p>
-          <p>فرهنگ عمید از راه پیوند به واژه‌یاب</p>
+          <p>فرهنگ عمید از راه پیوند به واژه&zwnj;یاب</p>
           <p>انگلیسی به انگلیسی: <span dir="ltr">Wordset</span> بر پایهٔ <span dir="ltr">WordNet 3.0 (Princeton)</span>، مجوز <span dir="ltr">CC BY-SA 4.0</span></p>
           <p>نقشهٔ مترادف انگلیسی: <span dir="ltr">Princeton WordNet 3.0 (WordNet License)</span></p>
-          <p>فارسی به انگلیسی و برعکس: ویکی‌واژه از طریق <span dir="ltr">kaikki.org</span>، مجوز <span dir="ltr">CC BY-SA</span></p>
-          <p>تلفظ‌ها: <span dir="ltr">voicegarden-lexicons</span> بر پایهٔ ویکی‌واژه (<span dir="ltr">CC BY-SA 4.0</span>) و <span dir="ltr">gruut</span> (<span dir="ltr">MIT</span>)</p>
-          <p>صداها: ویکی‌انبار (<span dir="ltr">Wikimedia Commons</span>) و <span dir="ltr">Lingua Libre</span>، <span dir="ltr">CC BY-SA</span></p>
-          <p>نمونه‌جمله‌ها: <span dir="ltr">Tatoeba (CC BY 2.0 FR)</span> و ویکی‌پدیای فارسی (<span dir="ltr">CC BY-SA 4.0</span>)</p>
-          <p>معادل‌های مصوب: فرهنگستان زبان و ادب فارسی (دفترهای ۱ تا ۲۰)، داده از پروژهٔ «اِملا» (<span dir="ltr">afshin-ir/emla</span>)</p>
+          <p>فارسی به انگلیسی و برعکس: ویکی&zwnj;واژه از طریق <span dir="ltr">kaikki.org</span>، مجوز <span dir="ltr">CC BY-SA</span></p>
+          <p>تلفظ&zwnj;ها: <span dir="ltr">voicegarden-lexicons</span> بر پایهٔ ویکی&zwnj;واژه (<span dir="ltr">CC BY-SA 4.0</span>) و <span dir="ltr">gruut</span> (<span dir="ltr">MIT</span>)</p>
+          <p>صداها: ویکی&zwnj;انبار (<span dir="ltr">Wikimedia Commons</span>) و <span dir="ltr">Lingua Libre</span>، <span dir="ltr">CC BY-SA</span></p>
+          <p>نمونه&zwnj;جمله&zwnj;ها: <span dir="ltr">Tatoeba (CC BY 2.0 FR)</span> و ویکی&zwnj;پدیای فارسی (<span dir="ltr">CC BY-SA 4.0</span>)</p>
+          <p>معادل&zwnj;های مصوب: فرهنگستان زبان و ادب فارسی (دفترهای ۱ تا ۲۰)، داده از پروژهٔ «اِملا» (<span dir="ltr">afshin-ir/emla</span>)</p>
         </div>
         <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
       </footer>
@@ -596,7 +596,7 @@ function wnInit() {
   function variants(n) { return [n, n.replace(/\u200c/g, ""), n.replace(/\u200c/g, " "), n.replace(/ /g, "\u200c")]; }
   function forms(key) { return key.split(/\s*،\s*/).filter(Boolean); }
   function label(key) { return forms(key)[0] || key; }
-  /* every headword form, ZWNJ- and space-blind; "خوش‌حال، خوشحال" answers to both spellings */
+  /* every headword form, ZWNJ- and space-blind; "خوش\u200cحال، خوشحال" answers to both spellings */
   var ALIAS = Object.create(null);
   KEYS.forEach(function (k) { var s = skey(k); if (!(s in ALIAS)) ALIAS[s] = k; });
   KEYS.forEach(function (k) { if (k.indexOf("،") >= 0) forms(k).forEach(function (f) { var s = skey(f); if (!(s in ALIAS)) ALIAS[s] = k; }); });
@@ -830,7 +830,7 @@ function wnInit() {
   function efOf(w) { var k = enorm(w); return has(EF, k) ? EF[k] : null; }
   function efFirst(w) { var e = efOf(w); return e && e[0] ? e[0] : ""; }
   function clip(s, n) { s = s || ""; return s.length > n ? s.slice(0, n - 1).trim() + "…" : s; }
-  var POS = { noun: "اسم", verb: "فعل", adj: "صفت", adjective: "صفت", adv: "قید", adverb: "قید", pron: "ضمیر", prep: "حرف اضافه", conj: "حرف ربط", intj: "صوت", num: "عدد", name: "نام خاص", particle: "ادات", phrase: "عبارت", proverb: "ضرب‌المثل", suffix: "پسوند", prefix: "پیشوند", interfix: "میانوند", character: "حرف", classifier: "واحد شمارش", det: "حرف تعریف", article: "حرف تعریف", punct: "نشانه", symbol: "نماد", contraction: "ادغام", prep_phrase: "گروه حرف اضافه‌ای" };
+  var POS = { noun: "اسم", verb: "فعل", adj: "صفت", adjective: "صفت", adv: "قید", adverb: "قید", pron: "ضمیر", prep: "حرف اضافه", conj: "حرف ربط", intj: "صوت", num: "عدد", name: "نام خاص", particle: "ادات", phrase: "عبارت", proverb: "ضرب\u200cالمثل", suffix: "پسوند", prefix: "پیشوند", interfix: "میانوند", character: "حرف", classifier: "واحد شمارش", det: "حرف تعریف", article: "حرف تعریف", punct: "نشانه", symbol: "نماد", contraction: "ادغام", prep_phrase: "گروه حرف اضافه\u200cای" };
   function posFa(p) { return POS[p] || p || ""; }
   function stems(k) {
     var out = [];
@@ -901,7 +901,7 @@ function wnInit() {
     var dk = dkCached(w);
     return !!(dk && dk.some(function (t) { return OLD_RE.test(t); }));
   }
-  var OLD_TIP = "برچسب خودکار، نه داوری فرهنگ: این واژه در فرهنگ دوزبانه نیامده، یا در معنی‌اش «قدیم»، «مهجور»، «شعر»، archaic، obsolete، literary یا dated آمده است.";
+  var OLD_TIP = "برچسب خودکار، نه داوری فرهنگ: این واژه در فرهنگ دوزبانه نیامده، یا در معنی\u200cاش «قدیم»، «مهجور»، «شعر»، archaic، obsolete، literary یا dated آمده است.";
   function feFirst(w) { var e = feOf(w); return e && e[0] && e[0][2][0] ? e[0][2][0] : ""; }
   function shortGloss(w) {
     var g = (gloss(w).split(" / ")[0] || feFirst(w) || "").split(/[;(]/)[0].trim();
@@ -1061,8 +1061,9 @@ function wnInit() {
       g.setAttribute("aria-label", "معنای " + fa(n.idx + 1));
     } else {
       n.rect = el("rect", {}, g);
-      n.text = el("text", {}, g); n.text.textContent = word;
-      g.setAttribute("aria-label", word);
+      var nw = zwForm(word);
+      n.text = el("text", {}, g); n.text.textContent = nw;
+      g.setAttribute("aria-label", nw);
     }
     n.hit = el("rect", { class: "x-hit" }); g.insertBefore(n.hit, g.firstChild);
     n.g = g; g._n = n;
@@ -1191,7 +1192,8 @@ function wnInit() {
     });
   }
   function frame() {
-    if (alpha < 0.004) { running = false; if (!fitted && !touched) { fitted = true; fit(true); } return; }
+    /* fit once more on the settled layout: nodes keep drifting after the early fit */
+    if (alpha < 0.004) { running = false; if (!touched) { fitted = true; fit(true); } return; }
     tick(); render();
     if (!fitted && !touched && alpha < 0.12) { fitted = true; fit(true); }
     requestAnimationFrame(frame);
@@ -1217,17 +1219,45 @@ function wnInit() {
       applyView(); if (t < 1) requestAnimationFrame(step);
     })(t0);
   }
+  /* zoom to fit: the box of every node and its label (from the rendered text), kept clear of the
+     floating buttons and legend; each overlay is cleared either above/below or beside, whichever zooms in more */
   function fit(anim) {
-    if (!nodes.length || !W) return;
-    var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    if (!nodes.length || !W || !H) return;
+    var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, m = 4;
     nodes.forEach(function (p) {
-      x0 = Math.min(x0, p.x - p.w / 2); x1 = Math.max(x1, p.x + p.w / 2);
-      y0 = Math.min(y0, p.y - p.h / 2); y1 = Math.max(y1, p.y + p.h / 2);
+      var hw = (p.w || 0) / 2, hh = (p.h || 0) / 2;
+      [p.rect, p.text, p.sub, p.g && p.g.querySelector("circle")].forEach(function (e) {
+        if (!e) return;
+        try {
+          var b = e.getBBox();
+          if (b && (b.width || b.height)) { hw = Math.max(hw, Math.abs(b.x), Math.abs(b.x + b.width)); hh = Math.max(hh, Math.abs(b.y), Math.abs(b.y + b.height)); }
+        } catch (_) {}
+      });
+      x0 = Math.min(x0, p.x - hw - m); x1 = Math.max(x1, p.x + hw + m);
+      y0 = Math.min(y0, p.y - hh - m); y1 = Math.max(y1, p.y + hh + m);
     });
-    var pad = W < 500 ? 16 : 36, top = allBtn.hidden ? pad : Math.max(pad, 56);
-    var k = Math.min((W - pad * 2) / (x1 - x0 || 1), (H - pad - top) / (y1 - y0 || 1), 1.3);
-    k = Math.max(0.3, k);
-    var to = { k: k, x: W / 2 - ((x0 + x1) / 2) * k, y: (top + H - pad) / 2 - ((y0 + y1) / 2) * k };
+    var pad = W < 500 ? 12 : 24, sr = svg.getBoundingClientRect(), ovs = [];
+    [allBtn, mapEl.querySelector(".x-tools"), mapEl.querySelector(".x-legend")].forEach(function (o) {
+      if (!o || o.hidden) return;
+      var r = o.getBoundingClientRect(); if (!r.width || !r.height) return;
+      var l = r.left - sr.left, t = r.top - sr.top, rr = r.right - sr.left, bb = r.bottom - sr.top;
+      ovs.push({ top: (t + bb) / 2 < H / 2, left: (l + rr) / 2 < W / 2, y: (t + bb) / 2 < H / 2 ? bb : H - t, x: (l + rr) / 2 < W / 2 ? rr : W - l });
+    });
+    var bw = (x1 - x0) || 1, bh = (y1 - y0) || 1, best = null;
+    for (var c = 0; c < (1 << ovs.length); c++) {
+      var L = pad, R = pad, T = pad, B = pad;
+      ovs.forEach(function (o, i) {
+        var g = 8;
+        if (c & (1 << i)) { if (o.left) L = Math.max(L, o.x + g); else R = Math.max(R, o.x + g); }
+        else { if (o.top) T = Math.max(T, o.y + g); else B = Math.max(B, o.y + g); }
+      });
+      var aw = W - L - R, ah = H - T - B; if (aw < 40 || ah < 40) continue;
+      var kk = Math.min(aw / bw, ah / bh, 1.3);
+      if (!best || kk > best.k) best = { k: kk, cx: L + aw / 2, cy: T + ah / 2 };
+    }
+    if (!best) best = { k: Math.min((W - pad * 2) / bw, (H - pad * 2) / bh, 1.3), cx: W / 2, cy: H / 2 };
+    var k = Math.max(0.08, best.k);
+    var to = { k: k, x: best.cx - ((x0 + x1) / 2) * k, y: best.cy - ((y0 + y1) / 2) * k };
     anim ? animateView(to) : (view = to, applyView());
   }
   function zoomAt(px, py, f) {
@@ -1239,7 +1269,7 @@ function wnInit() {
     var r = svg.getBoundingClientRect(), ow = W, oh = H;
     W = r.width; H = r.height;
     if (ow) { view.x += (W - ow) / 2; view.y += (H - oh) / 2; applyView(); }
-    if (fitted && !touched && !running) fit(false);
+    if (!touched && !running && nodes.length && W && H) { fitted = true; fit(false); }
     hideTip();
   }).observe(svg);
 
@@ -1301,7 +1331,7 @@ function wnInit() {
   });
   $("zin").onclick = function () { touched = true; zoomAt(W / 2, H / 2, 1.25); };
   $("zout").onclick = function () { touched = true; zoomAt(W / 2, H / 2, 0.8); };
-  $("zfit").onclick = function () { fit(true); };
+  $("zfit").onclick = function () { touched = false; fitted = true; fit(true); };
   var mapWord = "", mapKey = null, mapEn = null;
   allBtn.onclick = function () { showAll = !showAll; build(mapWord, mapKey, mapEn); };
 
@@ -1378,12 +1408,40 @@ function wnInit() {
     };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
   }
+  /* display only: a spelling without ZWNJ (or with a space for it) shows the ZWNJ form any VT headword or synonym has; lookups keep the key */
+  var ZW = null;
+  function zwForm(w) {
+    w = String(w == null ? "" : w);
+    if (!w || w.indexOf("\u200c") >= 0 || !isPersian(w)) return w;
+    if (!ZW) {
+      ZW = Object.create(null);
+      var add = function (x) { if (typeof x === "string" && x.indexOf("\u200c") >= 0) { var s = skey(x); if (!(s in ZW)) ZW[s] = norm(x); } };
+      KEYS.forEach(function (k) { forms(k).forEach(add); (D[k][0] || []).forEach(function (g) { g.forEach(add); }); (D[k][1] || []).forEach(add); });
+      Object.keys(G).forEach(add);
+    }
+    var z = ZW[skey(w)]; if (!z) return w;
+    var a = norm(w);
+    if (a.indexOf(" ") >= 0 && z.replace(/\u200c/g, " ") !== a) return w;
+    return z;
+  }
+  /* «کپی پیوند»: the public Hark address plus the route, as ?m=&w= (for a shell that forwards the query) and #m/w */
+  var PUBLIC_URL = "https://hark.com/site/3eb56813-3f49-41a0-9eb4-bf02b4e6b9ea";
+  function shareUrl() {
+    var r = routeNow(), qs = "?m=" + r.m + (r.w != null ? "&w=" + encodeURIComponent(r.w) : "");
+    return PUBLIC_URL + qs + r.hash;
+  }
+  function linkBtn() {
+    var b = h("button", "btn", "کپی پیوند"); b.type = "button"; b.setAttribute("aria-label", "کپی پیوند این واژه");
+    b.onclick = function () { copyText(shareUrl(), b); };
+    return b;
+  }
   function renderPanel(word, key) {
     detail.textContent = "";
-    var head = h("div", "x-word-head"), h2 = h("h2", null, word), cp = h("button", "btn", "کپی");
-    cp.type = "button"; cp.setAttribute("aria-label", "کپی کردن «" + word + "»");
-    cp.onclick = function () { copyText(word, cp); };
-    var pacts = h("div", "x-acts"); pacts.appendChild(starSlot(word, "fa", "fa")); pacts.appendChild(cp);
+    var shownW = zwForm(word);
+    var head = h("div", "x-word-head"), h2 = h("h2", null, shownW), cp = h("button", "btn", "کپی");
+    cp.type = "button"; cp.setAttribute("aria-label", "کپی کردن «" + shownW + "»");
+    cp.onclick = function () { copyText(shownW, cp); };
+    var pacts = h("div", "x-acts"); pacts.appendChild(starSlot(word, "fa", "fa")); pacts.appendChild(cp); pacts.appendChild(linkBtn());
     head.appendChild(h2); head.appendChild(pacts); detail.appendChild(head);
     var prl = pfLine(); detail.appendChild(prl);
     var gl = gloss(word);
@@ -1408,10 +1466,10 @@ function wnInit() {
     };
     dkCard(ck, dkb, true).then(drawn, function () {});
     if (!P) {
-      detail.appendChild(h("p", "x-note", "برای این واژه مدخل جداگانه‌ای نیست"));
+      detail.appendChild(h("p", "x-note", "برای این واژه مدخل جداگانه\u200cای نیست"));
       var rel = nodes.filter(function (n) { return n.type === "rel"; });
       if (rel.length) {
-        detail.appendChild(h("h3", null, "در مدخل‌های"));
+        detail.appendChild(h("h3", null, "در مدخل\u200cهای"));
         var box = h("div", "x-chips"); rel.forEach(function (n) { box.appendChild(chip(n.word, "var(--text-secondary)")); }); detail.appendChild(box);
       }
       return;
@@ -1447,10 +1505,11 @@ function wnInit() {
   function renderPanelEn(word, P) {
     detail.textContent = "";
     var head = h("div", "x-word-head"), h2 = h("h2", null, word); h2.dir = "ltr"; h2.lang = "en";
-    head.appendChild(h2); detail.appendChild(head);
+    var eacts = h("div", "x-acts"); eacts.appendChild(linkBtn());
+    head.appendChild(h2); head.appendChild(eacts); detail.appendChild(head);
     detail.appendChild(peRows(word));
     detail.appendChild(h("p", "x-count", fa(P.senses.length) + " معنا · " + fa(P.total) + " مترادف · " + fa(P.ants.length) + " متضاد"));
-    detail.appendChild(h("h3", null, "مترادف‌ها بر پایهٔ معنا"));
+    detail.appendChild(h("h3", null, "مترادف\u200cها بر پایهٔ معنا"));
     if (!P.senses.length) detail.appendChild(h("p", "x-empty", "مترادفی ثبت نشده"));
     var ol = h("ol", "x-senses");
     P.senses.forEach(function (g, i) {
@@ -1500,9 +1559,9 @@ function wnInit() {
   /* ---------- navigation and history ---------- */
   var hist = [], hi = -1, token = 0, MODE = "fa", recent = [], hinting = false, started = false;
   var stageEl = document.querySelector(".x-stage"), resEl = $("res"), R = $("rdetail"), modesEl = $("modes"), ex = $("examples");
-  var PH = { fa: "یه کلمهٔ فارسی بنویس…", fe: "واژهٔ فارسی برای معنی انگلیسی…", ef: "یه واژهٔ انگلیسی بنویس…", ee: "یه واژهٔ انگلیسی بنویس…", rh: "واژه‌ای که براش قافیه می‌خوای…" };
+  var PH = { fa: "یه کلمهٔ فارسی بنویس…", fe: "واژهٔ فارسی برای معنی انگلیسی…", ef: "یه واژهٔ انگلیسی بنویس…", ee: "یه واژهٔ انگلیسی بنویس…", rh: "واژه\u200cای که براش قافیه می\u200cخوای…" };
   var EX = {
-    fa: ["شاد", "دل‌تنگ", "زیبا", "سفر", "قدرت", "آرام"],
+    fa: ["شاد", "دل\u200cتنگ", "زیبا", "سفر", "قدرت", "آرام"],
     fe: ["کتاب", "دوست", "آسمان", "خانه", "باران", "امید"],
     ef: ["water", "love", "happy", "journey", "light", "freedom"],
     ee: ["courage", "run", "bright", "home", "quiet", "serendipity"],
@@ -1675,16 +1734,17 @@ function wnInit() {
     return s;
   }
   function wordHead(word, en) {
-    var head = h("div", "x-word-head"), h2 = h("h2", null, word); if (en) h2.dir = "ltr";
+    var shownW = en ? word : zwForm(word);
+    var head = h("div", "x-word-head"), h2 = h("h2", null, shownW); if (en) h2.dir = "ltr";
     var acts = h("div", "x-acts");
     acts.appendChild(starSlot(word, en ? "en" : "fa", MODE));
-    var cp = h("button", "btn", "کپی"); cp.type = "button"; cp.setAttribute("aria-label", "کپی کردن «" + word + "»");
-    cp.onclick = function () { copyText(word, cp); }; acts.appendChild(cp);
+    var cp = h("button", "btn", "کپی"); cp.type = "button"; cp.setAttribute("aria-label", "کپی کردن «" + shownW + "»");
+    cp.onclick = function () { copyText(shownW, cp); }; acts.appendChild(cp); acts.appendChild(linkBtn());
     head.appendChild(h2); head.appendChild(acts); return head;
   }
   function makeChip(w, m) {
     var en = isEn(m) || isLatin(w);
-    var b = h("button", "x-chip " + (en ? "x-chip--en" : "x-chip--fa"), w); b.type = "button";
+    var b = h("button", "x-chip " + (en ? "x-chip--en" : "x-chip--fa"), en ? w : zwForm(w)); b.type = "button";
     if (en) b.dir = "ltr";
     b.onclick = function () { go(w, m); };
     return b;
@@ -1711,7 +1771,7 @@ function wnInit() {
   }
   function dkCard(key, box, clamp, tapped) {
     var t = token;
-    box.textContent = ""; box.appendChild(h("h3", null, "معنی در لغت‌نامهٔ دهخدا"));
+    box.textContent = ""; box.appendChild(h("h3", null, "معنی در لغت\u200cنامهٔ دهخدا"));
     if (!tapped && !dataOn && !SH.dk.cache[shardIndex(key || " ", 48)]) {
       /* DATA_BASE is empty: load Dehkhoda only on a tap */
       var sb = h("button", "btn", "نمایش معنی"); sb.type = "button";
@@ -1725,12 +1785,12 @@ function wnInit() {
       if (t !== token) return defs;
       ld.remove();
       if (defs && defs.length) box.appendChild(defsList(defs.slice(0, 3), clamp));
-      else box.appendChild(h("p", "x-empty", "این واژه در لغت‌نامهٔ دهخدا نیامده"));
+      else box.appendChild(h("p", "x-empty", "این واژه در لغت\u200cنامهٔ دهخدا نیامده"));
       return defs;
     }, function () {
       if (t !== token) return null;
       ld.remove();
-      var p = h("p", "x-empty", "بارگذاری معنی‌ها ممکن نشد. "), r = h("button", "x-more", "دوباره");
+      var p = h("p", "x-empty", "بارگذاری معنی\u200cها ممکن نشد. "), r = h("button", "x-more", "دوباره");
       r.type = "button"; r.onclick = function () { dkCard(key, box, clamp); };
       p.appendChild(r); box.appendChild(p);
       return null;
@@ -1951,13 +2011,14 @@ function wnInit() {
         };
         c.appendChild(more);
       }
-      c.appendChild(h("p", "fineprint", "شاهدها خودکار از متن لغت‌نامهٔ دهخدا جدا شده‌اند و ممکن است گاهی دو بیت به هم چسبیده باشند."));
+      c.appendChild(h("p", "fineprint", "شاهدها خودکار از متن لغت\u200cنامهٔ دهخدا جدا شده\u200cاند و ممکن است گاهی دو بیت به هم چسبیده باشند."));
       c.hidden = false;
     }, function () {});
   }
   /* «نمونهٔ کاربرد»: real sentences from xpNN (Persian) and xeNN (English) shards; hidden on no data or a failed shard */
   var XP_SUF = "هایشان|هایمان|هایتان|ترین|هایی|هایش|هایم|هایت|است|های|شان|مان|تان|تر|ها|ان|ند|ید|یم|ام|ای|یی|ی|ش|م|ت";
-  var XP_SEP = "(?:" + CT_D + "[\\u200c ]?" + CT_D + ")";
+  /* a prefix or suffix joins only through ZWNJ, never a space, so a match never takes the space between two words */
+  var XP_SEP = "(?:" + CT_D + "\\u200c?" + CT_D + ")";
   function xpBody(key) {
     var cls = { "ی": "[یيى]", "ک": "[کك]", "ه": "[هة]", "ا": "[اأإٱ]", "و": "[وؤ]" }, parts = [];
     for (var i = 0; i < key.length; i++) {
@@ -1999,11 +2060,11 @@ function wnInit() {
     var wrap = h("div", "x-ct__list");
     c.appendChild(h("h3", null, "نمونهٔ کاربرد"));
     list.forEach(function (x) {
-      var src = en ? "Tatoeba" : x[2] === "w" ? "ویکی‌پدیا" : "تاتوئبا";
+      var src = en ? "Tatoeba" : x[2] === "w" ? "ویکی\u200cپدیا" : "تاتوئبا";
       wrap.appendChild(xpQuote(String(x[0]).trim(), x[1] ? String(x[1]).trim() : "", src, re, en));
     });
     c.appendChild(wrap);
-    c.appendChild(h("p", "fineprint", "جمله‌ها خودکار از تاتوئبا و ویکی‌پدیای فارسی برداشته شده‌اند و ویرایش نشده‌اند."));
+    c.appendChild(h("p", "fineprint", "جمله\u200cها خودکار از تاتوئبا و ویکی\u200cپدیای فارسی برداشته شده\u200cاند و ویرایش نشده\u200cاند."));
     c.hidden = false;
   }
   function xpCard(key, c) {
@@ -2026,7 +2087,7 @@ function wnInit() {
     }, function () {});
   }
   function xeAdd(key) { var c = card(); c.classList.add("x-xp"); c.hidden = true; R.appendChild(c); xeCard(key, c); }
-  /* «ریشه‌شناسی»: eyNN (Persian) and egNN (English) shards; the card stays hidden when a word has none or the shard fails */
+  /* «ریشه\u200cشناسی»: eyNN (Persian) and egNN (English) shards; the card stays hidden when a word has none or the shard fails */
   var EY_BASE = ["Indo-European", "Indo-Iranian", "Balto-Slavic", "West Germanic", "North Germanic", "East Germanic", "Anglo-Norman", "Anglo-French",
     "Anglo-Saxon", "Germanic", "Iranian", "English", "French", "Latin", "Greek", "German", "Dutch", "Norse", "Frisian", "Saxon", "Italian", "Spanish",
     "Portuguese", "Arabic", "Persian", "Hebrew", "Aramaic", "Syriac", "Sanskrit", "Hindi", "Urdu", "Turkish", "Turkic", "Mongolian", "Russian", "Polish",
@@ -2064,7 +2125,7 @@ function wnInit() {
     });
     if (!steps.length) return null;
     var ol = h("ol", "x-ey__chain"), ci = -1, prevL;
-    ol.setAttribute("aria-label", "سیر واژه از کهن‌ترین تا امروز");
+    ol.setAttribute("aria-label", "سیر واژه از کهن\u200cترین تا امروز");
     steps.forEach(function (s, i) {
       var li = h("li", "x-ey__step" + (s.l ? "" : " x-ey__step--raw"));
       if (s.l && s.l !== prevL) ci++;
@@ -2100,7 +2161,7 @@ function wnInit() {
       var ws = (e.w || []).filter(function (x) { return x && (x.t || (x.c && x.c.length)); }).slice(0, 3), d = e.d || {};
       if (!ws.length && !d.o && !d.n) return;
       c.textContent = "";
-      c.appendChild(h("h3", null, "ریشه‌شناسی"));
+      c.appendChild(h("h3", null, "ریشه\u200cشناسی"));
       /* summary: the first entry's relation, else an inherited chain's last stage, else Dehkhoda's origin tag */
       var w0 = ws[0], sum = eySummary(e), withC = null;
       ws.forEach(function (x) { if (!withC && x.c && x.c.length) withC = x; });
@@ -2120,11 +2181,11 @@ function wnInit() {
       var texts = ws.map(function (x) { return String(x.t || "").trim(); }).filter(Boolean);
       if (texts.length) {
         var det = h("details", "x-ey__more"); det.open = !ch && !d.n;
-        det.appendChild(h("summary", null, "توضیح کامل (انگلیسی، ویکی‌واژه)"));
+        det.appendChild(h("summary", null, "توضیح کامل (انگلیسی، ویکی\u200cواژه)"));
         det.appendChild(eyTexts(texts)); c.appendChild(det);
       }
-      var lp = h("p", "fineprint"); lp.appendChild(document.createTextNode("برای خانواده‌های ریشه‌ای بیشتر: "));
-      var a = h("a", "link", "ریشه (فرهنگ ریشه‌شناختی نورائی)"); a.href = "https://sfmqrb.github.io/rishe/"; a.target = "_blank"; a.rel = "noopener";
+      var lp = h("p", "fineprint"); lp.appendChild(document.createTextNode("برای خانواده\u200cهای ریشه\u200cای بیشتر: "));
+      var a = h("a", "link", "ریشه (فرهنگ ریشه\u200cشناختی نورائی)"); a.href = "https://sfmqrb.github.io/rishe/"; a.target = "_blank"; a.rel = "noopener";
       lp.appendChild(a); c.appendChild(lp);
       c.hidden = false;
     }, function () {});
@@ -2137,7 +2198,7 @@ function wnInit() {
       var texts = (list || []).map(function (x) { return x && String(x.t || "").trim(); }).filter(Boolean).slice(0, 2);
       if (!texts.length) return;
       c.textContent = "";
-      c.appendChild(h("h3", null, "ریشه‌شناسی"));
+      c.appendChild(h("h3", null, "ریشه\u200cشناسی"));
       c.appendChild(eyTexts(texts));
       c.hidden = false;
     }, function () {});
@@ -2286,7 +2347,7 @@ function wnInit() {
     var meta = feMeta(w); if (meta) c.appendChild(meta);
     if (feg) c.appendChild(feLine(feg));
     var fhl = h("p", "x-fhline"); fhl.hidden = true; c.appendChild(fhl);
-    if (!known) c.appendChild(h("p", "x-note", "این واژه در فهرست مترادف‌ها و فرهنگ دوزبانه پیدا نشد."));
+    if (!known) c.appendChild(h("p", "x-note", "این واژه در فهرست مترادف\u200cها و فرهنگ دوزبانه پیدا نشد."));
     var dkb = h("div", "x-dk"); c.appendChild(dkb);
     var mob = h("div", "x-dk x-mo"); mob.hidden = true; mob.dataset.w = w; c.appendChild(mob); c.appendChild(amidLink(w));
     if (feg) { var lk = h("div", "links"), b = h("button", "btn", "فارسی به انگلیسی"); b.type = "button"; b.onclick = function () { go(w, "fe"); }; lk.appendChild(b); c.appendChild(lk); }
@@ -2361,7 +2422,7 @@ function wnInit() {
       if (!r) return notFound(w, "ef");
       enMap(r.key, t);
       var c = card(); c.appendChild(wordHead(r.key, true)); c.appendChild(peRows(r.key)); stemNote(k, r, c);
-      c.appendChild(h("h3", null, "معادل‌های فارسی"));
+      c.appendChild(h("h3", null, "معادل\u200cهای فارسی"));
       if (r.ef) c.appendChild(chipRow(r.ef, "fa"));
       else c.appendChild(h("p", "x-empty", "معادل فارسی ثبت نشده"));
       R.appendChild(c);
@@ -2369,7 +2430,7 @@ function wnInit() {
       if (!has(EF, k)) didYouMean(k, "ef", r.key);
       if (r.skipped) { var d0 = card("معنی انگلیسی"); d0.appendChild(eeButton(r.key, "ef")); R.appendChild(d0); }
       if (r.ee) {
-        var d = card("معنی انگلیسی"), b = h("button", "btn", "همهٔ معنی‌ها"); b.type = "button";
+        var d = card("معنی انگلیسی"), b = h("button", "btn", "همهٔ معنی\u200cها"); b.type = "button";
         r.ee.slice(0, 3).forEach(function (s) { d.appendChild(senseEl(s, false)); });
         var lk = h("div", "links"); b.onclick = function () { go(r.key, "ee"); }; lk.appendChild(b); d.appendChild(lk);
         R.appendChild(d);
@@ -2388,7 +2449,7 @@ function wnInit() {
       if (!r) return notFound(w, "ee");
       enMap(r.key, t);
       var c = card(); c.appendChild(wordHead(r.key, true)); c.appendChild(peRows(r.key)); stemNote(k, r, c);
-      if (r.ef) { c.appendChild(h("h3", null, "معادل‌های فارسی")); c.appendChild(chipRow(r.ef, "fa")); }
+      if (r.ef) { c.appendChild(h("h3", null, "معادل\u200cهای فارسی")); c.appendChild(chipRow(r.ef, "fa")); }
       if (r.ee) c.appendChild(h("p", "x-count", fa(r.ee.length) + " معنا"));
       else if (r.skipped) c.appendChild(eeButton(r.key, "ee"));
       else c.appendChild(h("p", "x-empty", r.failed ? "بارگذاری معنی انگلیسی ممکن نشد" : "تعریف انگلیسی ثبت نشده"));
@@ -2407,9 +2468,9 @@ function wnInit() {
       xeAdd(r.key);
     });
   }
-  /* ---------- قافیه‌یاب: rhymes by written ending ---------- */
+  /* ---------- قافیه\u200cیاب: rhymes by written ending ---------- */
   var RH = { common: true, same: false, multi: false, radif: "" }, RHP = null, RHC = null, RH_CAP = 60;
-  var RH_HELP = "قافیه بر اساس حروف پایانی نوشتاری پیدا می‌شه؛ تلفظ و حرکت‌ها رو خودت چک کن.";
+  var RH_HELP = "قافیه بر اساس حروف پایانی نوشتاری پیدا می\u200cشه؛ تلفظ و حرکت\u200cها رو خودت چک کن.";
   var RH_GROUPS = ["قافیهٔ کامل", "قافیهٔ خوب", "قافیهٔ ساده"];
   /* letters only (diacritics, ZWNJ, spaces and marks dropped; ۀ/ہ/ە read as ه).
      A final ه after a consonant is silent; it counts when both words end in one and is set aside when only one does. */
@@ -2466,7 +2527,7 @@ function wnInit() {
     var b = h("button", "x-chip " + (e.c ? "x-chip--fa" : "x-chip--rare")); b.type = "button";
     b.appendChild(h("span", null, e.w));
     var rf = h("span", "x-radif", RH.radif); rf.hidden = !RH.radif; rf.setAttribute("aria-hidden", "true"); b.appendChild(rf);
-    if (!e.c) b.title = "فقط در لغت‌نامهٔ دهخدا (کم‌کاربرد)";
+    if (!e.c) b.title = "فقط در لغت\u200cنامهٔ دهخدا (کم\u200cکاربرد)";
     var st = h("span", "x-chip__star", "★"); st.setAttribute("aria-hidden", "true"); b.appendChild(st);
     b.setAttribute("aria-label", e.w + (e.c ? "" : "، فقط در دهخدا"));
     b.dataset.nbid = nbId(e.w, "fa"); if (NB.byId[b.dataset.nbid]) b.classList.add("is-saved");
@@ -2486,14 +2547,15 @@ function wnInit() {
   function renderRh(w) {
     begin();
     var t = token, top = card();
-    top.appendChild(h("h2", null, "قافیه برای «" + w + "»"));
+    var rhh = h("div", "x-word-head"), rha = h("div", "x-acts"); rha.appendChild(linkBtn());
+    rhh.appendChild(h("h2", null, "قافیه برای «" + zwForm(w) + "»")); rhh.appendChild(rha); top.appendChild(rhh);
     top.appendChild(h("p", "x-gloss", RH_HELP));
-    var bar = h("div", "x-rhbar"), sum = h("p", "x-count"), legend = h("p", "fineprint x-rhleg", "نقطهٔ کم‌رنگ: فقط در لغت‌نامهٔ دهخدا، کم‌کاربرد");
+    var bar = h("div", "x-rhbar"), sum = h("p", "x-count"), legend = h("p", "fineprint x-rhleg", "نقطهٔ کم\u200cرنگ: فقط در لغت\u200cنامهٔ دهخدا، کم\u200cکاربرد");
     var warn = h("div"), body = h("div", "x-rlist");
     function redraw() { if (t === token) drawRh(w, body, sum, legend); }
-    bar.appendChild(rhTog("فقط واژه‌های رایج", "common", redraw));
-    bar.appendChild(rhTog("هم‌اندازه (±۱ حرف)", "same", redraw));
-    bar.appendChild(rhTog("شامل ترکیب‌ها", "multi", redraw));
+    bar.appendChild(rhTog("فقط واژه\u200cهای رایج", "common", redraw));
+    bar.appendChild(rhTog("هم\u200cاندازه (±۱ حرف)", "same", redraw));
+    bar.appendChild(rhTog("شامل ترکیب\u200cها", "multi", redraw));
     var lab = h("label", "x-rf"), inp = h("input");
     lab.appendChild(h("span", null, "ردیف (اختیاری)"));
     inp.type = "text"; inp.value = RH.radif; inp.placeholder = "مثلاً است"; inp.autocomplete = "off"; inp.spellcheck = false;
@@ -2508,12 +2570,12 @@ function wnInit() {
     R.appendChild(top); R.appendChild(warn); R.appendChild(body);
     if (window.DK_WORDS) return drawRh(w, body, sum, legend);
     var ld = card(), p = h("p", "x-loading"); p.setAttribute("role", "status");
-    p.appendChild(h("span", "x-spin")); p.appendChild(document.createTextNode("در حال بارگذاری فهرست واژه‌های دهخدا…"));
+    p.appendChild(h("span", "x-spin")); p.appendChild(document.createTextNode("در حال بارگذاری فهرست واژه\u200cهای دهخدا…"));
     ld.appendChild(p); body.appendChild(ld);
     loadIdx().then(redraw, function () {
       if (t !== token) return;
       drawRh(w, body, sum, legend);
-      var n = card(), np = h("p", "x-empty", "فهرست دهخدا بارگذاری نشد؛ فقط واژه‌های فهرست مترادف و فرهنگ دوزبانه جست‌وجو شد. "), r = h("button", "x-more", "دوباره");
+      var n = card(), np = h("p", "x-empty", "فهرست دهخدا بارگذاری نشد؛ فقط واژه\u200cهای فهرست مترادف و فرهنگ دوزبانه جست\u200cوجو شد. "), r = h("button", "x-more", "دوباره");
       r.type = "button"; r.onclick = function () { show(shown); };
       np.appendChild(r); n.appendChild(np); warn.appendChild(n);
     });
@@ -2530,7 +2592,7 @@ function wnInit() {
     var total = groups[0].length + groups[1].length + groups[2].length;
     sum.textContent = fa(total) + " قافیه" + (hidden ? " · " + fa(hidden) + " واژهٔ دیگر با این فیلترها پنهان است" : "");
     if (!total) {
-      var c = card(); c.appendChild(h("p", "x-empty", "قافیه‌ای پیدا نشد"));
+      var c = card(); c.appendChild(h("p", "x-empty", "قافیه\u200cای پیدا نشد"));
       if (hidden) {
         var lk = h("div", "links"), b = h("button", "btn", "برداشتن فیلترها"); b.type = "button";
         b.onclick = function () { RH.common = false; RH.same = false; RH.multi = true; show(shown); };
@@ -2573,7 +2635,7 @@ function wnInit() {
     var c = card();
     c.appendChild(h("h2", null, isEn(m) ? "یه واژهٔ انگلیسی بنویس" : "یه واژهٔ فارسی بنویس"));
     if (m === "rh") c.appendChild(h("p", "x-gloss", RH_HELP));
-    c.appendChild(h("p", "x-gloss", "یا یکی از این‌ها را امتحان کن:"));
+    c.appendChild(h("p", "x-gloss", "یا یکی از این\u200cها را امتحان کن:"));
     var box = chipRow(EX[m], m); box.style.marginTop = "12px"; c.appendChild(box);
     R.appendChild(c);
   }
@@ -2591,10 +2653,10 @@ function wnInit() {
   function renderEx() {
     ex.textContent = "";
     if (recent.length) {
-      ex.appendChild(h("span", null, "جست‌وجوهای اخیر:"));
-      recent.slice(0, 5).forEach(function (r) { var b = h("button", "btn", r.w); b.type = "button"; b.dir = "auto"; b.onclick = function () { go(r.w, r.m); }; ex.appendChild(b); });
+      ex.appendChild(h("span", null, "جست\u200cوجوهای اخیر:"));
+      recent.slice(0, 5).forEach(function (r) { var b = h("button", "btn", isEn(r.m) ? r.w : zwForm(r.w)); b.type = "button"; b.dir = "auto"; b.onclick = function () { go(r.w, r.m); }; ex.appendChild(b); });
     }
-    ex.appendChild(h("span", recent.length ? "x-sep" : null, "نمونه‌ها:"));
+    ex.appendChild(h("span", recent.length ? "x-sep" : null, "نمونه\u200cها:"));
     EX[MODE].forEach(function (w) { var b = h("button", "btn", w); b.type = "button"; b.dir = "auto"; b.onclick = function () { go(w, MODE); }; ex.appendChild(b); });
   }
   function addRecent(m, w) {
@@ -2624,14 +2686,36 @@ function wnInit() {
       build(w, k); renderPanel(w, k); panel.scrollTop = 0;
     } else ({ fa: renderFa, fe: renderFe, ef: renderEf, ee: renderEe, rh: renderRh })[m](w);
     updateNav();
-    document.title = (m === "rh" ? "قافیهٔ " : "") + w + " · دُرج";
+    document.title = (isEn(m) ? w : zwForm(w)) + " | دُرج";
     wodSync();
   }
-  function hashFor(key) { return "#q=" + encodeURIComponent(key.slice(3)) + "&m=" + key.slice(0, 2); }
+  /* routes: #fa/عشق, #ee/water, #fe/…, #ef/…, #rh/…, #rev/…, #ana/…, #nb */
+  function hashFor(key) { return "#" + key.slice(0, 2) + "/" + encodeURIComponent(key.slice(3)); }
+  function routeNow() {
+    if (nbOpen) return { m: "nb", w: null, hash: "#nb" };
+    if (revOpen) return { m: "rev", w: revQ || "", hash: "#rev/" + encodeURIComponent(revQ || "") };
+    if (anaOpen) return { m: "ana", w: anaQ || "", hash: "#ana/" + encodeURIComponent(anaQ || "") };
+    var k = shown || hist[hi] || "fa|";
+    return { m: k.slice(0, 2), w: k.slice(3), hash: hashFor(k) };
+  }
+  /* when the page sits in a same-origin frame, mirror the route onto the visible address; a cross-origin shell refuses this and the route stays in the page's own URL */
+  function mirrorTop() {
+    if (window.top === window) return;
+    try {
+      var t = window.top, u = t.location.pathname + t.location.search + location.hash;
+      if (t.location.pathname + t.location.search + t.location.hash !== u) t.history.replaceState(t.history.state, "", u);
+    } catch (_) {}
+  }
+  function setUrl(how, state, url) {
+    if (!how || !canPush) return;
+    try { history[how === "push" ? "pushState" : "replaceState"](state, "", url); mirrorTop(); }
+    catch (_) { canPush = false; }
+  }
+  /* the landing word keeps a clean address, so a reload lands on the landing again */
   function saveEntry(key, replace) {
     if (!canPush && !replace) return;
-    try { history[replace ? "replaceState" : "pushState"]({ vt: key, i: hi }, "", hashFor(key)); }
-    catch (_) { canPush = false; }
+    var url = wodLanding && !started ? location.pathname + location.search : hashFor(key);
+    setUrl(replace ? "replace" : "push", { vt: key, i: hi }, url);
   }
   /* mode + word → "m|w"; English anywhere goes to انگلیسی به فارسی, Persian in an English mode goes to فارسی */
   function keyFor(word, mode) {
@@ -2661,8 +2745,11 @@ function wnInit() {
   function fwd() { if (hi < hist.length - 1) { if (canPush) history.forward(); else { hi++; show(hist[hi]); } } }
   function onNav(e) {
     var st = e && e.state, key = null;
+    mirrorTop();
+    if (st && st.nb) { nbShow(null); return; }
     if (st && typeof st.rev === "string") { revShow(st.rev, null); return; }
     if (st && typeof st.ana === "string") { anaShow(st.ana, null); return; }
+    if (!st) { var pn = parseHash(); if (pn && pn.nb) { if (!nbOpen) nbShow(null); return; } }
     if (!st) { var pr = parseHash(); if (pr && pr.rev != null) { if (!revOpen || revQ !== pr.rev.trim()) revShow(pr.rev, null); return; } }
     if (!st) { var pa = parseHash(); if (pa && pa.ana != null) { if (!anaOpen || anaQ !== pa.ana.trim()) anaShow(pa.ana, null); return; } }
     if (st && st.vt && typeof st.i === "number") {
@@ -2672,7 +2759,7 @@ function wnInit() {
     } else {
       var p = parseHash(); if (!p || !p.q) return;
       key = keyFor(p.q, PH[p.m] ? p.m : (isLatin(p.q) ? "ef" : "fa")); if (!key) return;
-      if (key === shown) return;
+      if (key === shown) { if (hinting) show(key); return; }
       hist = hist.slice(0, hi + 1); hist.push(key); hi = hist.length - 1;
       saveEntry(key, true);
     }
@@ -2777,7 +2864,7 @@ function wnInit() {
   var nbEl = $("nbv"), nbIn = $("nbin"), nbTab = modesEl.querySelector('[data-m="nb"]'), nbOpen = false, SES = null;
   var NBF = { q: "", lang: "all", sort: "new", rev: false };
   var IV = [0, 1, 2, 4, 8, 16];
-  var MN = { fa: "فارسی", fe: "فارسی به انگلیسی", ef: "انگلیسی به فارسی", ee: "انگلیسی به انگلیسی", rh: "قافیه‌یاب" };
+  var MN = { fa: "فارسی", fe: "فارسی به انگلیسی", ef: "انگلیسی به فارسی", ee: "انگلیسی به انگلیسی", rh: "قافیه\u200cیاب" };
   function api() { return window.Hark && window.Hark.app ? window.Hark.app : null; }
   function ymd(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   function today() { return ymd(new Date()); }
@@ -2788,7 +2875,7 @@ function wnInit() {
   function errText(e) {
     var c = e && e.code;
     if (c === "sign_in") return "برای ذخیره در دفترچه، وارد Hark شو.";
-    if (c === "not_viewer") return "این صفحه را فقط می‌توانی ببینی؛ ذخیره برایت باز نیست.";
+    if (c === "not_viewer") return "این صفحه را فقط می\u200cتوانی ببینی؛ ذخیره برایت باز نیست.";
     if (c === "rate_limited") return "تغییرها زیاد شد؛ چند لحظهٔ دیگر دوباره امتحان کن.";
     if (c === "daily_limit") return "این صفحه امروز به سقف تغییراتش رسیده است.";
     if (c === "timeout") return "پاسخ دیر رسید؛ دوباره امتحان کن.";
@@ -2909,7 +2996,7 @@ function wnInit() {
     var head = slot.closest(".x-word-head"); if (!head || !head.parentNode) return;
     var nx = head.nextElementSibling; if (nx && nx.classList.contains("x-nbnote")) return;
     var row = h("div", "x-nbnote"), lab = h("label", null, "یادداشت (اختیاری)"), inp = h("input", "x-in"), b = h("button", "btn", "ثبت یادداشت");
-    var lid = "nbn-" + Date.now(); inp.id = lid; lab.htmlFor = lid; inp.type = "text"; inp.maxLength = 500; inp.dir = "auto"; inp.placeholder = "مثلاً جمله‌ای که این واژه را در آن دیدی";
+    var lid = "nbn-" + Date.now(); inp.id = lid; lab.htmlFor = lid; inp.type = "text"; inp.maxLength = 500; inp.dir = "auto"; inp.placeholder = "مثلاً جمله\u200cای که این واژه را در آن دیدی";
     b.type = "button";
     function save() {
       b.disabled = true;
@@ -2939,8 +3026,10 @@ function wnInit() {
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = (Math.random() * (i + 1)) | 0, t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
   /* ---------- the notebook view ---------- */
-  function nbShow() {
+  function nbShow(how) {
+    var was = nbOpen;
     revClose(); anaClose(); token++; hinting = true; nbOpen = true; hideTip(); close();
+    if (!was || how === "replace") setUrl(how, { nb: 1 }, "#nb");
     stageEl.hidden = true; resEl.hidden = true; nbEl.hidden = false; appEl.classList.remove("is-enmap");
     Array.prototype.forEach.call(modesEl.children, function (b) { b.setAttribute("aria-selected", String(b === nbTab)); });
     if (SES) drawSes(); else drawNb();
@@ -2955,7 +3044,7 @@ function wnInit() {
   }
   modesEl.addEventListener("click", function (e) {
     var b = e.target.closest("button[data-m]"); if (!b) return;
-    if (b === nbTab) { e.stopPropagation(); nbShow(); return; }
+    if (b === nbTab) { e.stopPropagation(); nbShow("push"); return; }
     if (b === revTab) { e.stopPropagation(); if (!revOpen) revShow(revQ, "push"); revInput.focus(); return; }
     if (b === anaTab) { e.stopPropagation(); if (!anaOpen) anaShow(anaQ, "push"); anaInput.focus(); return; }
     if ((nbOpen || revOpen || anaOpen) && b.dataset.m === MODE) {
@@ -2969,7 +3058,7 @@ function wnInit() {
     var top = card(); top.appendChild(h("h2", null, "دفترچهٔ من"));
     nbIn.appendChild(top);
     if (NB.state === "off") {
-      top.appendChild(h("p", "x-gloss", "دفترچه و فلش‌کارت‌ها فقط وقتی کار می‌کنند که این صفحه در Hark باز شده باشد. بقیهٔ دُرج همین‌جا کار می‌کند."));
+      top.appendChild(h("p", "x-gloss", "دفترچه و فلش\u200cکارت\u200cها فقط وقتی کار می\u200cکنند که این صفحه در Hark باز شده باشد. بقیهٔ دُرج همین\u200cجا کار می\u200cکند."));
       return;
     }
     if (NB.state === "loading") { top.appendChild(loadingEl()); return; }
@@ -2978,14 +3067,14 @@ function wnInit() {
       ep.appendChild(rb); top.appendChild(ep); return;
     }
     if (NB.state === "anon") {
-      top.appendChild(h("p", "x-gloss", "برای ذخیرهٔ واژه‌ها و مرور با فلش‌کارت، وارد Hark شو. دفترچهٔ هر کس مال خودش است و روی همهٔ دستگاه‌هایش می‌ماند."));
-      top.appendChild(h("p", "fineprint", "جست‌وجو، نقشهٔ واژه‌ها و قافیه‌یاب بدون ورود هم کار می‌کنند."));
+      top.appendChild(h("p", "x-gloss", "برای ذخیرهٔ واژه\u200cها و مرور با فلش\u200cکارت، وارد Hark شو. دفترچهٔ هر کس مال خودش است و روی همهٔ دستگاه\u200cهایش می\u200cماند."));
+      top.appendChild(h("p", "fineprint", "جست\u200cوجو، نقشهٔ واژه\u200cها و قافیه\u200cیاب بدون ورود هم کار می\u200cکنند."));
       return;
     }
     var n = NB.words.length, due = dueList(), sk = streak(false);
     top.appendChild(h("p", "x-count", fa(n) + " واژه · " + fa(due.length) + " کارت آمادهٔ مرور · " + (sk ? fa(sk) + " روز پیاپی مرور" : "هنوز مروری ثبت نشده")));
     if (!n) {
-      top.appendChild(h("p", "x-gloss", "هنوز واژه‌ای ذخیره نکرده‌ای. در هر نتیجه روی «ذخیره» بزن، یا در قافیه‌یاب روی قافیه نگه دار."));
+      top.appendChild(h("p", "x-gloss", "هنوز واژه\u200cای ذخیره نکرده\u200cای. در هر نتیجه روی «ذخیره» بزن، یا در قافیه\u200cیاب روی قافیه نگه دار."));
       return;
     }
     var boxes = h("p", "x-boxes"), cnt = [0, 0, 0, 0, 0, 0];
@@ -3008,7 +3097,7 @@ function wnInit() {
     top.appendChild(lk);
 
     var lc = card(), bar = h("div", "x-nbbar"), qi = h("input", "x-in");
-    qi.type = "search"; qi.value = NBF.q; qi.placeholder = "جست‌وجو در دفترچه…"; qi.dir = "auto"; qi.setAttribute("aria-label", "جست‌وجو در دفترچه");
+    qi.type = "search"; qi.value = NBF.q; qi.placeholder = "جست\u200cوجو در دفترچه…"; qi.dir = "auto"; qi.setAttribute("aria-label", "جست\u200cوجو در دفترچه");
     var seg = h("div", "x-seg"); seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "زبان");
     [["all", "همه"], ["fa", "فارسی"], ["en", "انگلیسی"]].forEach(function (o) {
       var b = h("button", null, o[1]); b.type = "button"; b.setAttribute("aria-pressed", String(NBF.lang === o[0]));
@@ -3016,7 +3105,7 @@ function wnInit() {
       seg.appendChild(b);
     });
     var sel = h("select", "x-sel"); sel.setAttribute("aria-label", "ترتیب");
-    [["new", "تازه‌ترین"], ["abc", "الفبایی"], ["weak", "ضعیف‌ترین اول"]].forEach(function (o) { var op = h("option", null, o[1]); op.value = o[0]; sel.appendChild(op); });
+    [["new", "تازه\u200cترین"], ["abc", "الفبایی"], ["weak", "ضعیف\u200cترین اول"]].forEach(function (o) { var op = h("option", null, o[1]); op.value = o[0]; sel.appendChild(op); });
     sel.value = NBF.sort; sel.onchange = function () { NBF.sort = sel.value; drawList(list); };
     qi.addEventListener("input", function () { NBF.q = qi.value; drawList(list); });
     bar.appendChild(qi); bar.appendChild(seg); bar.appendChild(sel);
@@ -3036,7 +3125,7 @@ function wnInit() {
     if (NBF.sort === "abc") items.sort(function (a, b) { return a.word.localeCompare(b.word, a.lang === "en" ? "en" : "fa"); });
     else if (NBF.sort === "weak") items.sort(function (a, b) { return a.box - b.box || (a.due < b.due ? -1 : a.due > b.due ? 1 : 0); });
     else items.sort(function (a, b) { return a.saved < b.saved ? 1 : a.saved > b.saved ? -1 : 0; });
-    if (!items.length) { list.appendChild(h("p", "x-empty", "واژه‌ای با این جست‌وجو پیدا نشد.")); return; }
+    if (!items.length) { list.appendChild(h("p", "x-empty", "واژه\u200cای با این جست\u200cوجو پیدا نشد.")); return; }
     items.forEach(function (w) { list.appendChild(nbItem(w)); });
   }
   function nbItem(w) {
@@ -3050,7 +3139,7 @@ function wnInit() {
     if (isDue(w)) hd.appendChild(h("span", "chip", "آمادهٔ مرور"));
     it.appendChild(hd);
     it.appendChild(prSlot("x-nbpr", w.word, w.lang));
-    var m = h("p", "x-nbm", w.meaning || "معنی‌ای ذخیره نشده"); m.dir = "auto"; it.appendChild(m);
+    var m = h("p", "x-nbm", w.meaning || "معنی\u200cای ذخیره نشده"); m.dir = "auto"; it.appendChild(m);
     if (w.note) { var nt = h("p", "x-nbn", w.note); nt.dir = "auto"; it.appendChild(nt); }
     it.appendChild(h("p", "x-nbd", "ذخیره: " + faDate(w.saved) + " · از " + (MN[w.mode] || MN.fa)));
     var acts = h("div", "x-nbacts"); it.appendChild(acts);
@@ -3108,7 +3197,7 @@ function wnInit() {
     c.appendChild(bar);
     var fc = h("button", "x-fc"); fc.type = "button";
     var word = h("span", "x-fc__big", w.word); if (en) word.dir = "ltr";
-    var mean = h("span", "x-fc__mid", w.meaning || "معنی‌ای ذخیره نشده"); mean.dir = "auto";
+    var mean = h("span", "x-fc__mid", w.meaning || "معنی\u200cای ذخیره نشده"); mean.dir = "auto";
     var back = h("span", "x-fc__back");
     if (NBF.rev) { fc.appendChild(mean); back.appendChild(word); word.className = "x-fc__mid"; }
     else { fc.appendChild(word); back.appendChild(mean); }
@@ -3126,7 +3215,7 @@ function wnInit() {
     k.type = d.type = "button";
     k.onclick = function () { answer(true); }; d.onclick = function () { answer(false); };
     btns.appendChild(k); btns.appendChild(d); c.appendChild(btns);
-    c.appendChild(h("p", "fineprint", SES.free ? "مرور آزاد جعبه‌ها را بالا نمی‌برد؛ «بلد نبودم» کارت را به جعبهٔ ۱ برمی‌گرداند." : "روی رایانه: فاصله برای برگرداندن، → بلد بودم، ← بلد نبودم."));
+    c.appendChild(h("p", "fineprint", SES.free ? "مرور آزاد جعبه\u200cها را بالا نمی\u200cبرد؛ «بلد نبودم» کارت را به جعبهٔ ۱ برمی\u200cگرداند." : "روی رایانه: فاصله برای برگرداندن، → بلد بودم، ← بلد نبودم."));
     nbIn.appendChild(c);
     if (nbOpen) (SES.flip ? k : fc).focus({ preventScroll: true });
   }
@@ -3173,7 +3262,7 @@ function wnInit() {
   });
   tabLabel();
 
-  /* ---------- جست‌وجوی معکوس: meaning → word, from rvNN.js (Dehkhoda, 48-way like dk) and rgNN.js (WordNet, 24-way like ee) ---------- */
+  /* ---------- جست\u200cوجوی معکوس: meaning → word, from rvNN.js (Dehkhoda, 48-way like dk) and rgNN.js (WordNet, 24-way like ee) ---------- */
   function toSet(s) { var o = Object.create(null); s.split(" ").forEach(function (w) { o[w] = 1; }); return o; }
   /* "ها", "های", "ی" alone are what a ZWNJ split leaves of a suffix */
   var RV_STOP_FA = toSet("و در به از که را با این آن یا هم بر برای است شود شده باشد کردن کرده کند کسی چیزی چیز یک نیز ها های ی");
@@ -3230,8 +3319,8 @@ function wnInit() {
   }
   function revBuild() {
     revIn.textContent = "";
-    var c = card(); c.appendChild(h("h2", null, "جست‌وجوی معکوس"));
-    c.appendChild(h("p", "x-gloss", "معنا یا توصیفی بنویس تا واژه‌اش پیدا شود؛ فارسی یا انگلیسی."));
+    var c = card(); c.appendChild(h("h2", null, "جست\u200cوجوی معکوس"));
+    c.appendChild(h("p", "x-gloss", "معنا یا توصیفی بنویس تا واژه\u200cاش پیدا شود؛ فارسی یا انگلیسی."));
     var bar = h("div", "x-rvbar"), btn = h("button", "btn", "بگرد");
     revInput = h("input", "x-in"); revInput.type = "search"; revInput.dir = "auto"; revInput.autocomplete = "off"; revInput.spellcheck = false;
     revInput.placeholder = "مثلاً شاد و خشنود، ترس از آب، a feeling of fear"; revInput.setAttribute("aria-label", "توصیف معنا");
@@ -3247,7 +3336,7 @@ function wnInit() {
     });
     c.appendChild(hp0);
     revBox = h("div", "x-rvres"); revBox.setAttribute("aria-live", "polite"); c.appendChild(revBox);
-    c.appendChild(h("p", "fineprint", "نتیجه‌ها از متن تعریف‌های دهخدا و وردنت ساخته می‌شوند و ممکن است همیشه دقیق نباشند."));
+    c.appendChild(h("p", "fineprint", "نتیجه\u200cها از متن تعریف\u200cهای دهخدا و وردنت ساخته می\u200cشوند و ممکن است همیشه دقیق نباشند."));
     revIn.appendChild(c);
   }
   function revShow(query, how) {
@@ -3257,7 +3346,7 @@ function wnInit() {
     Array.prototype.forEach.call(modesEl.children, function (b) { b.setAttribute("aria-selected", String(b === revTab)); });
     if (!revInput) revBuild();
     revInput.value = query || "";
-    revEl.scrollTop = 0; document.title = "جست‌وجوی معکوس · دُرج";
+    revEl.scrollTop = 0; document.title = "جست\u200cوجوی معکوس · دُرج";
     revSearch(how);
     wodSync();
   }
@@ -3268,9 +3357,7 @@ function wnInit() {
     Array.prototype.forEach.call(modesEl.children, function (b) { b.setAttribute("aria-selected", String(b.dataset.m === MODE)); });
   }
   function revHash(how) {
-    if (!how || !canPush) return;
-    try { history[how === "push" ? "pushState" : "replaceState"]({ rev: revQ }, "", "#rev/" + encodeURIComponent(revQ)); }
-    catch (_) { canPush = false; }
+    setUrl(how, { rev: revQ }, "#rev/" + encodeURIComponent(revQ));
   }
   function revSearch(how) {
     clearTimeout(revTimer);
@@ -3278,10 +3365,10 @@ function wnInit() {
     if (how === "replace" && q0 === revQ && revBox.childNodes.length && revBox.dataset.q === q0) return;
     revQ = q0; revHash(how); revBox.dataset.q = q0;
     var t = ++revTok; revBox.textContent = ""; if (revIO) revIO.disconnect();
-    if (!q0) { revBox.appendChild(h("p", "x-empty", "توصیفی بنویس، مثلاً «شاد و خشنود» یا «a feeling of fear»؛ واژه‌هایی که با آن معنا جورند این‌جا می‌آیند.")); return; }
+    if (!q0) { revBox.appendChild(h("p", "x-empty", "توصیفی بنویس، مثلاً «شاد و خشنود» یا «a feeling of fear»؛ واژه\u200cهایی که با آن معنا جورند این\u200cجا می\u200cآیند.")); return; }
     var en = isLatin(q0), toks = rvTokens(q0, en);
     if (!toks.length) { revBox.appendChild(h("p", "x-empty", "واژهٔ معناداری در این توصیف نیست؛ چند واژهٔ دیگر بنویس.")); return; }
-    var ld = loadingEl(); ld.lastChild.textContent = "در حال جست‌وجو…"; revBox.appendChild(ld);
+    var ld = loadingEl(); ld.lastChild.textContent = "در حال جست\u200cوجو…"; revBox.appendChild(ld);
     Promise.all(toks.map(function (x) { return rvList(x, en); })).then(function (lists) {
       if (t !== revTok) return;
       var ex = Object.create(null);
@@ -3291,14 +3378,14 @@ function wnInit() {
     }, function () {
       if (t !== revTok) return;
       revBox.textContent = ""; revBox.dataset.q = "";
-      var p = h("p", "x-empty", "بارگذاری داده‌ها ممکن نشد. "), r = h("button", "x-more", "دوباره");
+      var p = h("p", "x-empty", "بارگذاری داده\u200cها ممکن نشد. "), r = h("button", "x-more", "دوباره");
       r.type = "button"; r.onclick = function () { revSearch(null); };
       p.appendChild(r); revBox.appendChild(p);
     });
   }
   function revDraw(res, en, q0) {
     revBox.textContent = "";
-    if (!res.length) { revBox.appendChild(h("p", "x-empty", "واژه‌ای با این معنا پیدا نشد؛ توصیف کوتاه‌تر یا واژه‌های دیگری امتحان کن.")); return; }
+    if (!res.length) { revBox.appendChild(h("p", "x-empty", "واژه\u200cای با این معنا پیدا نشد؛ توصیف کوتاه\u200cتر یا واژه\u200cهای دیگری امتحان کن.")); return; }
     var cnt = h("p", "x-count", fa(res.length) + " واژه برای "), qb = h("bdi", null, "«" + q0 + "»");
     cnt.appendChild(qb); revBox.appendChild(cnt);
     var g = h("div", "x-rvgrid"), chips = [];
@@ -3452,8 +3539,8 @@ function wnInit() {
   }
   function anaBuildUI() {
     anaIn.textContent = "";
-    var c = card(); c.appendChild(h("h2", null, "آناگرام (جابه‌جایی حروف)"));
-    c.appendChild(h("p", "x-gloss", "واژه یا چند حرف بنویس؛ فارسی یا انگلیسی. «؟» یا «*» جای هر حرفی می‌نشیند."));
+    var c = card(); c.appendChild(h("h2", null, "آناگرام (جابه\u200cجایی حروف)"));
+    c.appendChild(h("p", "x-gloss", "واژه یا چند حرف بنویس؛ فارسی یا انگلیسی. «؟» یا «*» جای هر حرفی می\u200cنشیند."));
     var bar = h("div", "x-rvbar"), btn = h("button", "btn", "بگرد");
     anaInput = h("input", "x-in"); anaInput.type = "search"; anaInput.dir = "auto"; anaInput.autocomplete = "off"; anaInput.spellcheck = false;
     anaInput.placeholder = "مثلاً مرد، کتاب، ر؟ز یا listen"; anaInput.setAttribute("aria-label", "حروف برای آناگرام");
@@ -3469,7 +3556,7 @@ function wnInit() {
     });
     c.appendChild(hp0);
     anaBox = h("div", "x-rvres"); anaBox.setAttribute("aria-live", "polite"); c.appendChild(anaBox);
-    c.appendChild(h("p", "fineprint", "واژه‌ها از فهرست دهخدا و وردنت می‌آیند؛ فاصله، نیم‌فاصله و اعراب نادیده گرفته می‌شوند و «آ» با «ا» یکی است."));
+    c.appendChild(h("p", "fineprint", "واژه\u200cها از فهرست دهخدا و وردنت می\u200cآیند؛ فاصله، نیم\u200cفاصله و اعراب نادیده گرفته می\u200cشوند و «آ» با «ا» یکی است."));
     anaIn.appendChild(c);
   }
   function anaShow(query, how) {
@@ -3490,9 +3577,7 @@ function wnInit() {
     Array.prototype.forEach.call(modesEl.children, function (b) { b.setAttribute("aria-selected", String(b.dataset.m === MODE)); });
   }
   function anaHash(how) {
-    if (!how || !canPush) return;
-    try { history[how === "push" ? "pushState" : "replaceState"]({ ana: anaQ }, "", "#ana/" + encodeURIComponent(anaQ)); }
-    catch (_) { canPush = false; }
+    setUrl(how, { ana: anaQ }, "#ana/" + encodeURIComponent(anaQ));
   }
   function anaSearch(how) {
     clearTimeout(anaTimer);
@@ -3500,14 +3585,14 @@ function wnInit() {
     if (how === "replace" && q0 === anaQ && anaBox.childNodes.length && anaBox.dataset.q === q0) return;
     anaQ = q0; anaHash(how); anaBox.dataset.q = q0;
     var t = ++anaTok; anaBox.textContent = "";
-    if (!q0) { anaBox.appendChild(h("p", "x-empty", "یک واژه بنویس، مثلاً «مرد» یا «listen»؛ واژه‌هایی که با همان حروف ساخته می‌شوند این‌جا می‌آیند.")); return; }
+    if (!q0) { anaBox.appendChild(h("p", "x-empty", "یک واژه بنویس، مثلاً «مرد» یا «listen»؛ واژه\u200cهایی که با همان حروف ساخته می\u200cشوند این\u200cجا می\u200cآیند.")); return; }
     var p = anaParse(q0);
-    if (p.total < 2 || !p.ls.length) { anaBox.appendChild(h("p", "x-empty", "دست‌کم دو حرف بنویس، که یکی‌شان حرف واقعی باشد.")); return; }
+    if (p.total < 2 || !p.ls.length) { anaBox.appendChild(h("p", "x-empty", "دست\u200cکم دو حرف بنویس، که یکی\u200cشان حرف واقعی باشد.")); return; }
     var lang = p.en ? "en" : "fa", ready = !!ANA[lang];
     if (!ready) {
-      var ld = loadingEl(); ld.lastChild.textContent = window.DK_WORDS && window.EE_WORDS ? "در حال آماده‌سازی…" : "در حال بارگذاری فهرست واژه‌ها…";
+      var ld = loadingEl(); ld.lastChild.textContent = window.DK_WORDS && window.EE_WORDS ? "در حال آماده\u200cسازی…" : "در حال بارگذاری فهرست واژه\u200cها…";
       anaBox.appendChild(ld);
-      loadIdx().then(function () { if (t === anaTok && !ANA[lang]) ld.lastChild.textContent = "در حال آماده‌سازی…"; }, function () {});
+      loadIdx().then(function () { if (t === anaTok && !ANA[lang]) ld.lastChild.textContent = "در حال آماده\u200cسازی…"; }, function () {});
     }
     anaBuild(lang).then(function (o) {
       if (t !== anaTok) return;
@@ -3516,7 +3601,7 @@ function wnInit() {
     }, function () {
       if (t !== anaTok) return;
       anaBox.textContent = ""; anaBox.dataset.q = "";
-      var e = h("p", "x-empty", "بارگذاری فهرست واژه‌ها ممکن نشد. "), r = h("button", "x-more", "دوباره");
+      var e = h("p", "x-empty", "بارگذاری فهرست واژه\u200cها ممکن نشد. "), r = h("button", "x-more", "دوباره");
       r.type = "button"; r.onclick = function () { anaSearch(null); };
       e.appendChild(r); anaBox.appendChild(e);
     });
@@ -3526,31 +3611,31 @@ function wnInit() {
     anaBox.textContent = "";
     var info = fa(p.ls.length) + " حرف" + (p.blanks ? " · " + fa(p.blanks) + " جای خالی" : "") + " · ";
     var cnt = h("p", "x-count", info), qb = h("bdi", null, "«" + q0 + "»"); cnt.appendChild(qb); anaBox.appendChild(cnt);
-    if (p.total > ANA_MAXQ) anaBox.appendChild(h("p", "fineprint", "بیش از " + fa(ANA_MAXQ) + " حرف است؛ فقط آناگرام‌های کامل جست‌وجو شد. برای دیدن واژه‌های کوتاه‌تر، حروف را کم‌تر کن."));
+    if (p.total > ANA_MAXQ) anaBox.appendChild(h("p", "fineprint", "بیش از " + fa(ANA_MAXQ) + " حرف است؛ فقط آناگرام\u200cهای کامل جست\u200cوجو شد. برای دیدن واژه\u200cهای کوتاه\u200cتر، حروف را کم\u200cتر کن."));
     /* 1. same letters */
-    var s1 = h("div", "x-anasec"); s1.appendChild(h("h3", null, "آناگرام‌های کامل"));
+    var s1 = h("div", "x-anasec"); s1.appendChild(h("h3", null, "آناگرام\u200cهای کامل"));
     if (r.full.length) {
       if (r.fullN > r.full.length) s1.appendChild(h("p", "x-count", fa(r.full.length) + " از " + fa(r.fullN) + " واژه"));
       var b1 = h("div", "x-chips"); r.full.forEach(function (x) { b1.appendChild(anaChip(o.W[x], en)); }); s1.appendChild(b1);
-    } else s1.appendChild(h("p", "x-empty", p.blanks ? "واژه‌ای هم‌اندازه با این حروف پیدا نشد." : "آناگرام کاملی برای این حروف پیدا نشد."));
+    } else s1.appendChild(h("p", "x-empty", p.blanks ? "واژه\u200cای هم\u200cاندازه با این حروف پیدا نشد." : "آناگرام کاملی برای این حروف پیدا نشد."));
     anaBox.appendChild(s1);
     /* 2. a subset of the letters, grouped by length */
     if (p.total > ANA_MAXQ) return anaTail();
-    var s2 = h("div", "x-anasec"); s2.appendChild(h("h3", null, "واژه‌هایی که با این حروف ساخته می‌شوند"));
+    var s2 = h("div", "x-anasec"); s2.appendChild(h("h3", null, "واژه\u200cهایی که با این حروف ساخته می\u200cشوند"));
     if (r.sub.length) {
-      if (r.subMore) s2.appendChild(h("p", "x-count", fa(ANA_CAP) + " واژهٔ بلندتر و رایج‌تر"));
+      if (r.subMore) s2.appendChild(h("p", "x-count", fa(ANA_CAP) + " واژهٔ بلندتر و رایج\u200cتر"));
       var L = -1, row = null;
       r.sub.forEach(function (x) {
         var n = o.K[x].length;
         if (n !== L) { L = n; s2.appendChild(h("p", "x-analen", fa(n) + " حرفی")); row = h("div", "x-chips"); s2.appendChild(row); }
         row.appendChild(anaChip(o.W[x], en));
       });
-    } else s2.appendChild(h("p", "x-empty", p.total <= ANA_MIN ? "واژه‌های کوتاه‌تر از " + fa(ANA_MIN) + " حرف نشان داده نمی‌شوند." : "واژهٔ کوتاه‌تری با این حروف پیدا نشد."));
+    } else s2.appendChild(h("p", "x-empty", p.total <= ANA_MIN ? "واژه\u200cهای کوتاه\u200cتر از " + fa(ANA_MIN) + " حرف نشان داده نمی\u200cشوند." : "واژهٔ کوتاه\u200cتری با این حروف پیدا نشد."));
     anaBox.appendChild(s2);
     anaTail();
     function anaTail() {
       if (!(r.full.length || r.sub.length)) return;
-      if (NB.state === "on") anaBox.appendChild(h("p", "fineprint", "روی هر واژه بزن تا باز شود؛ نگه داشتنش آن را در دفترچه ذخیره می‌کند."));
+      if (NB.state === "on") anaBox.appendChild(h("p", "fineprint", "روی هر واژه بزن تا باز شود؛ نگه داشتنش آن را در دفترچه ذخیره می\u200cکند."));
       else if (NB.state === "anon") anaBox.appendChild(h("p", "fineprint", "روی هر واژه بزن تا باز شود. برای ذخیره در دفترچه، وارد Hark شو."));
     }
   }
@@ -3559,8 +3644,9 @@ function wnInit() {
   var wodEl = $("wod"), wodLink = $("wodlink"), wodLanding = true, wodReady = false, wodDay = null, wodLand = null;
   function wodSync() {
     if (!wodEl) return;
-    var on = wodReady && wodLanding && MODE === "fa" && !nbOpen && !revOpen && !anaOpen;
+    var land = wodLanding && MODE === "fa" && !nbOpen && !revOpen && !anaOpen, on = wodReady && land;
     wodEl.hidden = !on; appEl.classList.toggle("is-wod", on);
+    if (land) document.title = "دُرج | Dorj";
   }
   /* whole local days since 2026-01-01 (Date.UTC on local Y/M/D, so DST never shifts the count) */
   function wodIndex(d) { return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 0, 1)) / 86400000); }
@@ -3643,7 +3729,7 @@ function wnInit() {
     lk.appendChild(cp); b.appendChild(lk);
     inn.appendChild(a); inn.appendChild(b); wodEl.appendChild(inn);
     var pv = h("div", "x-wod__prev"), seen = {}; seen[skey(word)] = 1;
-    pv.appendChild(h("span", null, "واژه‌های روزهای قبل:"));
+    pv.appendChild(h("span", null, "واژه\u200cهای روزهای قبل:"));
     for (var j = 1; j <= 6; j++) {
       var pk = wodAt(i - j); if (!pk) continue;
       var pw = wodWord(pk); if (seen[skey(pw)]) continue; seen[skey(pw)] = 1;
@@ -3671,8 +3757,29 @@ function wnInit() {
   });
 
   /* ---------- start ---------- */
-  function parseHash() {
-    var s = location.hash.slice(1); if (!s) return null;
+  /* the route on load: this page's hash, then ?m=&w=, then (same-origin frame only) the visible address */
+  function parseRoute() {
+    var r = parseHash(); if (r) return r;
+    r = parseQuery(location.search); if (r) return r;
+    if (window.top !== window) {
+      try { var t = window.top.location; r = parseHash(t.hash) || parseQuery(t.search); if (r) return r; } catch (_) {}
+    }
+    return null;
+  }
+  function parseQuery(search) {
+    var p; try { p = new URLSearchParams(search || ""); } catch (_) { return null; }
+    var m = (p.get("m") || "").trim(), w = p.get("w");
+    if (m === "nb") return { nb: true };
+    if (m === "rev") return { rev: w || "" };
+    if (m === "ana") return { ana: w || "" };
+    if (w == null || !w.trim()) return null;
+    return { q: w, m: PH[m] ? m : null };
+  }
+  function parseHash(raw) {
+    var s = (raw == null ? location.hash : raw).replace(/^#/, ""); if (!s) return null;
+    if (s === "nb" || s === "nb/") return { nb: true };
+    var rm = /^(fa|fe|ef|ee|rh)\/(.*)$/.exec(s);
+    if (rm) { try { var rw = decodeURIComponent(rm[2].replace(/\+/g, " ")); return rw.trim() ? { q: rw, m: rm[1] } : null; } catch (_) { return null; } }
     if (/^rev(\/|$)/.test(s)) { try { return { rev: decodeURIComponent(s.slice(4).replace(/\+/g, " ")) }; } catch (_) { return { rev: "" }; } }
     if (/^ana(\/|$)/.test(s)) { try { return { ana: decodeURIComponent(s.slice(4).replace(/\+/g, " ")) }; } catch (_) { return { ana: "" }; } }
     try {
@@ -3686,11 +3793,11 @@ function wnInit() {
   }
   setMode("fa");
   var r0 = svg.getBoundingClientRect(); W = r0.width; H = r0.height;
-  var hp = parseHash(), st0 = null;
+  var hp = parseRoute(), st0 = null;
   try { st0 = history.state; } catch (_) {}
   if (st0 && st0.vt && typeof st0.i === "number") { hi = st0.i; hist.length = st0.i + 1; }
   wodLand = ["عشق", "شاد", "زیبا"].map(find).filter(Boolean)[0] || KEYS[0];
-  wodLanding = !(hp && (hp.q || hp.rev != null || hp.ana != null));
+  wodLanding = !(hp && (hp.q || hp.rev != null || hp.ana != null || hp.nb));
   if (hp && hp.q) go(hp.q, PH[hp.m] ? hp.m : (isLatin(hp.q) ? "ef" : "fa"), true);
   else go(wodLand, "fa", true);
   for (var hk = 0; hk < hist.length; hk++) if (!hist[hk]) hist[hk] = hist[hi];
@@ -3699,18 +3806,19 @@ function wnInit() {
   if (hp && hp.rev != null) revShow(hp.rev, "replace");
   if (hp && hp.ana != null) anaShow(hp.ana, "replace");
   nbLoad();
+  if (hp && hp.nb) nbShow("replace");
   window.addEventListener("popstate", onNav);
   window.addEventListener("hashchange", function () { onNav(null); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () {
-    nodes.forEach(measure); reheat(0.3); render(); fitted = false; touched = false;
+    nodes.forEach(measure); fitted = false; touched = false; reheat(0.3); render(); if (reduce) { fitted = true; fit(false); }
   });
 }
 (function () {
   function boot() {
     var el = document.getElementById("boot");
-    if (!window.VT_DATA) { if (el) document.getElementById("boot-msg").textContent = "داده‌های دُرج بارگذاری نشد. صفحه را دوباره باز کن."; return; }
+    if (!window.VT_DATA) { if (el) document.getElementById("boot-msg").textContent = "داده\u200cهای دُرج بارگذاری نشد. صفحه را دوباره باز کن."; return; }
     try { wnInit(); if (el) el.hidden = true; }
-    catch (err) { console.error(err); if (el) document.getElementById("boot-msg").textContent = "مشکلی در راه‌اندازی پیش آمد. صفحه را دوباره باز کن."; }
+    catch (err) { console.error(err); if (el) document.getElementById("boot-msg").textContent = "مشکلی در راه\u200cاندازی پیش آمد. صفحه را دوباره باز کن."; }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
