@@ -3,3 +3,5 @@ Data files for the واژه‌نگار dictionary page.
 - Dehkhoda (dk*.js): n9e6y/persian-dehkhoda-dictionary, CC BY-NC-SA 4.0 (non-commercial)
 - English-English (ee*.js): Wordset / WordNet 3.0, CC BY-SA 4.0
 - Persian-English (fe.js, ef.js): Wiktionary via kaikki.org, CC BY-SA
+
+- English thesaurus (th*.js): Princeton WordNet 3.0 (WordNet License)
