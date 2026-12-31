@@ -1424,15 +1424,22 @@ function wnInit() {
     if (a.indexOf(" ") >= 0 && z.replace(/\u200c/g, " ") !== a) return w;
     return z;
   }
-  /* «کپی پیوند»: the public Hark address plus the route, as ?m=&w= (for a shell that forwards the query) and #m/w */
-  var PUBLIC_URL = "https://hark.com/site/3eb56813-3f49-41a0-9eb4-bf02b4e6b9ea";
+  /* «کپی پیوند»: always the GitHub app address, as #mode/word (the hash route the router reads) */
+  var PUBLIC_URL = "https://mahdisirat.github.io/-Dorj-data/app/";
   function shareUrl() {
-    var r = routeNow(), qs = "?m=" + r.m + (r.w != null ? "&w=" + encodeURIComponent(r.w) : "");
-    return PUBLIC_URL + qs + r.hash;
+    var r = routeNow();
+    return PUBLIC_URL + "#" + r.m + (r.w != null ? "/" + encodeURIComponent(r.w) : "");
   }
   function linkBtn() {
     var b = h("button", "btn", "کپی پیوند"); b.type = "button"; b.setAttribute("aria-label", "کپی پیوند این واژه");
-    b.onclick = function () { copyText(shareUrl(), b); };
+    b.onclick = function () {
+      var text = shareUrl(), ok = function () { toast("پیوند کپی شد"); };
+      var fallback = function () {
+        var t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select();
+        try { document.execCommand("copy"); ok(); } catch (_) {} t.remove();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+    };
     return b;
   }
   function renderPanel(word, key) {
