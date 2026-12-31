@@ -5,3 +5,4 @@ Data files for the واژه‌نگار dictionary page.
 - Persian-English (fe.js, ef.js): Wiktionary via kaikki.org, CC BY-SA
 
 - English thesaurus (th*.js): Princeton WordNet 3.0 (WordNet License)
+- Poetic citations (ct*.js): extracted from the same Dehkhoda dataset, CC BY-NC-SA 4.0
