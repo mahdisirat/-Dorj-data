@@ -6,3 +6,4 @@ Data files for the واژه‌نگار dictionary page.
 
 - English thesaurus (th*.js): Princeton WordNet 3.0 (WordNet License)
 - Poetic citations (ct*.js): extracted from the same Dehkhoda dataset, CC BY-NC-SA 4.0
+- Pronunciation (pf*.js Persian IPA + Finglish, pe*.js English US/UK/AU IPA): voicegarden-lexicons v0.8.1 (Wiktionary CC BY-SA 4.0, gruut MIT)
