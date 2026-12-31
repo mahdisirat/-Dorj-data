@@ -1,5 +1,5 @@
 /* Dorj service worker: app shell precached; dictionary shards and audio cached as you use them. */
-var V='dorj-v3', SHELL=['./','index.html','hark.css','hark-hero.css','hark-charts.css','hark.js','vt_data.js','fe.js','ef.js','Vazirmatn-FD-Regular.woff2','Vazirmatn-FD-Bold.woff2','icon-192.png','icon-512.png','manifest.webmanifest'];
+var V='dorj-v4', SHELL=['./','index.html','hark.css','hark-hero.css','hark-charts.css','hark.js','vt_data.js','fe.js','ef.js','Vazirmatn-FD-Regular.woff2','Vazirmatn-FD-Bold.woff2','icon-192.png','icon-512.png','manifest.webmanifest'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(V).then(function(c){return c.addAll(SHELL);}).then(function(){return self.skipWaiting();}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==V&&x!=='dorj-data';}).map(function(x){return caches.delete(x);}));}).then(function(){return self.clients.claim();}));});
 self.addEventListener('fetch',function(e){

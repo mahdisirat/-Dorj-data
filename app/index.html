@@ -1870,7 +1870,7 @@ function wnInit() {
   }
   function moSense(text) {
     var p = h("p"), m = /^\s*\(([^()]*\.[^()]*)\)\s*/.exec(text);
-    if (m) { p.appendChild(h("span", "pill", m[1].trim())); text = text.slice(m[0].length); }
+    if (m) { p.appendChild(h("span", "pill", m[1].trim())); p.appendChild(document.createTextNode(" ")); text = text.slice(m[0].length); }
     p.appendChild(document.createTextNode(text)); return p;
   }
   function moDraw(blocks, word, box) {
@@ -1884,6 +1884,7 @@ function wnInit() {
         b.head.forEach(function (x) {
           var s = h("span", x[0] === "r" ? "pill x-mo__pr" : "pill", x[1]);
           if (x[0] === "o") s.title = "ریشه"; else if (x[0] === "r") s.title = "تلفظ";
+          if (hd.firstChild) hd.appendChild(document.createTextNode(" "));
           hd.appendChild(s);
         });
         el.appendChild(hd); rows++;
@@ -1896,7 +1897,7 @@ function wnInit() {
         if (it.t === "p") el.appendChild(moSense(it.x));
         else if (it.t === "s") {
           if (!ol) { ol = h("ol", "x-defs"); el.appendChild(ol); }
-          var li = h("li"); li.appendChild(h("span", "x-num", fa(it.n))); li.appendChild(moSense(it.x)); ol.appendChild(li);
+          var li = h("li"); li.appendChild(h("span", "x-num", fa(it.n))); li.appendChild(document.createTextNode(" ")); li.appendChild(moSense(it.x)); ol.appendChild(li);
         } else {
           if (!ul) { ul = h("ul", "x-mo__id"); el.appendChild(ul); }
           var il = h("li"); il.appendChild(h("b", null, it.x[0]));
@@ -1980,7 +1981,7 @@ function wnInit() {
     if (cut < 0) { ctFill(p, text, ms, 0, text.length); return p; }
     var a = h("span", "x-ct__m"), b = h("span", "x-ct__m");
     ctFill(a, text, ms, 0, cut); ctFill(b, text, ms, cut + 1, text.length);
-    p.appendChild(a); p.appendChild(b);
+    p.appendChild(a); p.appendChild(document.createTextNode(" ")); p.appendChild(b);
     return p;
   }
   function ctCard(key, c) {
@@ -2001,7 +2002,7 @@ function wnInit() {
         q.appendChild(cp);
         if (src) {
           var s = h("p", "x-ct__src");
-          if (!/^\(.*\)$/.test(src)) s.appendChild(h("small", null, "از"));
+          if (!/^\(.*\)$/.test(src)) { s.appendChild(h("small", null, "از")); s.appendChild(document.createTextNode(" ")); }
           s.appendChild(document.createTextNode(src));
           q.appendChild(s);
         }
@@ -2055,7 +2056,7 @@ function wnInit() {
     var q = h("blockquote", "x-ct__q"); q.dir = en ? "ltr" : "rtl";
     var p = h("p", "x-ct__v" + (en ? " x-xp__ltr" : "")); p.dir = en ? "ltr" : "rtl"; if (en) p.lang = "en";
     ctFill(p, text, ctMatches(text, re), 0, text.length);
-    p.appendChild(h("span", "x-xp__src", src));
+    p.appendChild(document.createTextNode(" ")); p.appendChild(h("span", "x-xp__src", src));
     q.appendChild(p);
     var cp = h("button", "btn", "کپی"); cp.type = "button"; cp.setAttribute("aria-label", "کپی کردن این جمله");
     cp.onclick = function () { copyText(text, cp); };
@@ -2138,13 +2139,13 @@ function wnInit() {
       if (s.l && s.l !== prevL) ci++;
       if (s.l) li.style.setProperty("--c", color(Math.max(ci, 0)));
       li.style.animationDelay = (reduce ? 0 : i * 60) + "ms";
-      if (s.l) li.appendChild(h("span", "x-ey__l", s.l));
+      if (s.l) { li.appendChild(h("span", "x-ey__l", s.l)); li.appendChild(document.createTextNode(" ")); }
       var f = h("span", "x-ey__f", s.f); f.dir = "ltr"; li.appendChild(f);
       prevL = s.l; ol.appendChild(li);
     });
     var end = h("li", "x-ey__step x-ey__step--end");
     end.style.animationDelay = (reduce ? 0 : steps.length * 60) + "ms";
-    end.appendChild(h("span", "x-ey__l", "فارسی")); end.appendChild(h("span", "x-ey__f", word));
+    end.appendChild(h("span", "x-ey__l", "فارسی")); end.appendChild(document.createTextNode(" ")); end.appendChild(h("span", "x-ey__f", word));
     ol.appendChild(end);
     return ol;
   }
@@ -3711,7 +3712,7 @@ function wnInit() {
       var q = h("blockquote", "x-ct__q"); q.dir = "rtl"; q.appendChild(ctVerse(verse, re));
       if (src) {
         var s = h("p", "x-ct__src");
-        if (!/^\(.*\)$/.test(src)) s.appendChild(h("small", null, "از"));
+        if (!/^\(.*\)$/.test(src)) { s.appendChild(h("small", null, "از")); s.appendChild(document.createTextNode(" ")); }
         s.appendChild(document.createTextNode(src)); q.appendChild(s);
       }
       b.appendChild(q);
